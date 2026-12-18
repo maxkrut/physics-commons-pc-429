@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 50, "objective": 50, "improves_record": true, "thickness_ticks": 28676679, "message": "Certified the common passive stack on all three wavelength operators"}

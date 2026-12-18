@@ -1,0 +1,13 @@
+SHA-256: 1f902214d71ba43ea1a8810a99d86b124bae076b9c3232d32604596dde9737ae
+Layers: 53 ticks: 28676679 minimum width (ticks): 33883
+Ceiling in 200 nm units: 50
+1536862 pm: error <= 0.009104987180 at |m| = 34 power >= 0.716877970427 at |m| = 34
+1550000 pm: error <= 0.004286578509 at |m| = 34 power >= 0.918262822566 at |m| = 34
+1563364 pm: error <= 0.009038780732 at |m| = 34 power >= 0.751249120963 at |m| = 34
+All 207 signed entries reproduced.
+1536862 pm +/- 1 pm: lower bounds on cleared inequalities 0.000424876250 0.016469053501
+1550000 pm +/- 1 pm: lower bounds on cleared inequalities 0.001378864341 0.902221540338
+1563364 pm +/- 1 pm: lower bounds on cleared inequalities 0.000159664118 0.200319333380
+Full transverse interval on each window: error < 0.0099 and power > 0.71.
+1542 nm, normal incidence: candidate power <= 0.003982641131
+1542 nm, normal incidence: reference power <= 0.002955553399
